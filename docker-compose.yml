@@ -5,7 +5,7 @@ services:
     build: ./NetlifyBackEND
     container_name: backend
     ports:
-      - "5000:5000"
+      - "5050:5000"
     volumes:
       - ./NetlifyBackEND:/app
       - /app/node_modules        # prevents overwriting with Windows node_modules
@@ -16,6 +16,6 @@ services:
     build: ./freeMirror
     container_name: netfree-frontend
     ports:
-      - "3000:80"
+      - "3030:80"
     depends_on:
       - backend
