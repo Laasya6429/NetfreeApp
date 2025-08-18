@@ -62,7 +62,7 @@ app.get('/showData', async (req, res) => {
   res.send(data);
 });
 
-app.listen(5000, () => {
-  console.log('server started at 5000');
+app.listen(5050, () => {
+  console.log('server started at 5050');
 });
 

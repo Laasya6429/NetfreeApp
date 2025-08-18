@@ -16,9 +16,6 @@ const LoginPage = () => {
 
   const handleSubmit = () => {
     const userDetails = { email, password };
-    // const url = isLogin
-    //   ? 'http://34.31.27.59:5000/login'
-    //   : 'http://34.31.27.59:5000/register';
     const url = isLogin
       ? 'http://localhost:5000/login'
       : 'http://localhost:5000/register';
