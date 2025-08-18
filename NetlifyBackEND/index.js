@@ -8,7 +8,15 @@ const cors = require('cors');
 const SECRET_KEY = 'ramSuperSecretKey123';
 const app = express();
 app.use(express.json());
-app.use(cors());
+const corsOptions = {
+  origin: 'http://localhost:5173', 
+  methods: ['GET', 'POST'],
+  allowedHeaders: ['Content-Type', 'Authorization'],
+  credentials: true
+};
+
+app.use(cors(corsOptions));
+
 
 const myDBPath = path.join(__dirname, 'goodreads.db');
 let db = null;
